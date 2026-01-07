@@ -14,5 +14,5 @@ myPromise
      console.log(reason);
 })
     .finally(()=>{
-        console.log('Pues a seguir con mi vida');
+        console.log('Pues a seguir con mi LIFE');
 });
