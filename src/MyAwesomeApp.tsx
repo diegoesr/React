@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-3
+
 export default function MyAwesomeApp() {
 
     const firstName = 'Diego';
